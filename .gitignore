@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+*.sqlite3
+
+# Data files
+merged_faiss.index
+merged_index.json
+volumes/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
